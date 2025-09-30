@@ -1,0 +1,107 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.fundo {
+    background-color: #202020;
+    height: 100vh;
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+}
+
+.calculadora {
+    position: absolute;
+    width: 90%;
+    max-width: 320px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border-radius: 8px;
+    padding: 15px;
+    box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.7);
+    background: #2d2d2d;
+}
+
+table {
+    margin: auto;
+    width: 100%;
+    border-spacing: 5px;
+}
+
+.botao {
+    width: 60px;
+    height: 40px;
+    font-size: 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.5);
+    transition: background 0.2s, transform 0.1s;
+    margin: 2px;
+    background: #333333;
+    border: none;
+    color: #fff;
+}
+
+.botao:hover {
+    background-color: #2a2a2a;
+}
+
+.botao:active {
+    transform: scale(0.95);
+}
+
+.operador {
+    background-color: #2a2a2a;
+}
+
+.igual {
+    background-color: #1c62d1;
+    color: white;
+}
+
+.limpar {
+    background-color: #2a2a2a;
+}
+
+#visor {
+    background: #1e1e1e;
+    border-radius: 8px;
+    box-shadow: inset 0 0 5px rgba(0,0,0,0.5);
+    width: 100%;
+    min-height: 90px;
+    margin: 15px auto;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    color: #fff;
+    text-align: right;
+}
+
+#expressao {
+    font-size: 15px;    
+    color: #bbb;
+    word-wrap: break-word;
+    white-space: normal;
+} 
+
+#resultado {
+    font-family: 'Courier New', monospace;
+    background: #1e1e1e;
+    border-radius: 6px;
+    box-shadow: inset 0 0 5px rgba(0, 0, 0, 0.5);
+    width: 100%;
+    height: 75px;              
+    min-height: 70px;          
+    margin: 15px auto;
+    font-size: 30px;
+    color: #fff;
+    text-align: right;
+    padding: 15px;
+    white-space: normal;       
+    word-wrap: break-word;     
+    overflow: hidden;          
+}
